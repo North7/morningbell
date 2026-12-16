@@ -1,317 +1,301 @@
 {
-  "date": "2026-12-15",
-  "slot": "us",
-  "edition": 88,
-  "written_utc": "2026-12-15T23:18:21Z",
+  "date": "2026-12-16",
+  "slot": "tw",
+  "edition": 89,
+  "written_utc": "2026-12-16T08:18:38Z",
   "stance": {
-    "label": "Pullback deepens · stick to the plan",
+    "label": "Bear-market bounce · DCA as planned",
     "tone": "cold",
-    "short": "Inflation weighs"
+    "short": "Expiry-day V-turn"
   },
-  "headline": "Hot core PPI outweighs Oracle: S&P 500 falls 1.3% to its lowest close since April",
-  "summary": "The US pullback is deepening, and the push now comes from rate-hike worries: core PPI rose 0.4% m/m, twice the forecast, and the Dow gave back its 2026 gain. By the rules the US is still a pullback with higher risk; no new lights turned on. Chips fell only slightly and the TSMC ADR fell under 2%, and Taiwan already dropped yesterday, so today's open faces less pressure. Watch futures settlement and tonight's retail sales.",
+  "headline": "TSMC's Texas fab sparks a rebound: TAIEX claws back 2,100 points intraday to close up 2.12%",
+  "summary": "Today's surge is an oversold bounce inside a bear market, not a turn: up 764 points, but foreigners bought less than NT$0.1B and 90% of stocks remain below the 200-day line. By the rules Taiwan is still a bear market with rising risk. Tomorrow watch whether the central bank hikes; Friday morning, whether Micron's results can steady AI chip stocks.",
   "watch": [
-    {
-      "label": "QQQ tier 4",
-      "sym": "QQQ",
-      "value": 607.73,
-      "note": "−20% from the high; closed 626.53 on 12/15, 3.0% away; the nearest tier of the nine"
-    },
-    {
-      "label": "SPY tier 3",
-      "sym": "SPY",
-      "value": 662.23,
-      "note": "−15% from the high; closed 688.57 on 12/15, 3.8% away; was 5.0% a day earlier"
-    },
     {
       "label": "0050 tier 5",
       "sym": "TW_0050",
       "value": 81.55,
-      "note": "−30% from the high; closed 85.00 on 12/15, 4.1% away; watch how the TSMC ADR drop carries over today"
+      "note": "Down 30% from the high. Closed 86.50 on 12/16, 5.7% away; today's bounce widened the gap"
+    },
+    {
+      "label": "TAIEX −20% line",
+      "sym": "TW_TAIEX",
+      "value": 39858,
+      "note": "Close back above it, then hold the 200-day line for 5 days, to return to a pullback; about 8% away on 12/16"
+    },
+    {
+      "label": "QQQ tier 4",
+      "sym": "QQQ",
+      "value": 607.73,
+      "note": "Down 20% from the high. Closed 626.53 on 12/15, 3.0% away; the closest tier among the nine"
     }
   ],
   "modules": {
     "overview": {
-      "lead": "The US pullback deepened and the S&P 500 closed at its lowest since April; the selling is not only about AI, as hotter core inflation brought rate-hike worries back.",
+      "lead": "Taiwan stocks staged a V-turn on futures expiry day, breaking the prior low intraday before closing up 2.12%. This is a technical bounce after a deep fall; flows have not turned.",
       "points": [
-        "S&P 500 closed at 6,893, down 1.30%.",
-        "The Dow fell 1.62% and erased its gain for the year.",
-        "Nasdaq fell 0.87%; the chip index fell only 0.52%.",
-        "Nvidia (NVDA) fell 3.56% and is about half its peak.",
-        "All 11 sectors fell, energy the most, as oil hit a four-month low."
+        "The TAIEX closed at 36,867, up 764 points.",
+        "It fell as low as 34,848 intraday; the range was the 7th largest ever.",
+        "TSMC (2330) closed at NT$2,020, up 1.0%.",
+        "MediaTek (2454) rose 4.62%; Global Unichip (3443) went from limit-down to limit-up.",
+        "The three institutional groups bought a net NT$4.355B; foreigners only NT$0.056B.",
+        "Turnover was about NT$864.6B; volume did not dry up."
       ]
     },
     "focus": {
-      "lead": "QQQ is the nearest of the nine to its next tier, just 3.0% away; the two Taiwan funds' 12/15 NAVs already show Taiwan's slump, each down over 3%.",
+      "lead": "All three Taiwan names bounced today, but 0050 is now 5.7% from tier 5, further than before. QQQ is still the closest of the nine to its next tier.",
       "points": [
-        "QQQ tier 4 is 607.73, 3.0% away.",
-        "SPY tier 3 is 3.8% away, from 5.0% a day earlier.",
-        "0050 tier 5 is 4.1% away (12/15).",
-        "Allianz Taiwan Technology (TW000T3604Y3) NAV fell 3.27% on 12/15; at −43.9% it is the deepest of the nine.",
-        "Cathay Taiwan High Dividend (TW000T3786A8) NAV fell 3.13% on 12/15.",
-        "The two AB funds, Fidelity Japan Value (LU0997587083) and NB Taiwan-Japan (TW000T5011A9) have NAVs only through 12/14.",
-        "The largest overlap is still Allianz Taiwan Technology and Cathay Taiwan High Dividend: 6 names, about 26.8%."
+        "0050 closed at 86.50, up 1.76%.",
+        "0050 tier 5 is 81.55, 5.7% away.",
+        "QQQ is 3.0% from tier 4; SPY 3.8% from tier 3 (12/15).",
+        "AB American Growth (LU0683600562) NAV on 12/15 is 3.7% from tier 3.",
+        "The three Taiwan funds' NAVs run only to 12/15 or 12/14 and miss today's bounce.",
+        "Allianz Taiwan Tech (TW000T3604Y3) and Cathay Taiwan High Dividend (TW000T3786A8) share 6 names, about 26.8%."
       ]
     },
     "position": {
-      "lead": "No new trigger under the framework today; the US drop brought the next tiers for QQQ and SPY closer.",
+      "lead": "No new trigger under the framework today. Taiwan's bounce pushed 0050's next tier further away; the two US names are unchanged from the morning edition.",
       "points": [
+        "0050 tier 5 is 81.55, 5.7% away.",
         "QQQ tier 4 is 607.73, 3.0% away.",
         "SPY tier 3 is 662.23, 3.8% away.",
-        "0050 tier 5 is 81.55, 4.1% away.",
-        "AB American Growth (LU0683600562) tier 3 is 80.35, 5.0% away on the 12/14 NAV.",
-        "Allianz Taiwan Technology, Cathay Taiwan High Dividend and AB International Technology (LU0060230025) have used all tiers.",
-        "VIX is 25.4; the framework's acceleration condition is not on."
+        "AB American Growth tier 3 is 80.35; the 12/15 NAV is 3.7% away.",
+        "Allianz Taiwan Tech, Cathay Taiwan High Dividend and AB International Technology (LU0060230025) have used all tiers.",
+        "VIX is 25.4; the framework's acceleration rule is not on."
       ]
     },
     "macro": {
-      "lead": "Today's new pressure is inflation: core PPI came in at twice the forecast, so the door to more Fed hikes next year stays open.",
+      "lead": "Rates are this week's other test for Taiwan: the central bank may hike pre-emptively tomorrow, and US core inflation is still heating up.",
       "points": [
-        "November PPI fell 0.1% m/m; core rose 0.4%.",
-        "New York Fed President Williams said more hikes may still be needed next year.",
-        "The 10-year yield is 4.84%, 0.17 points above the 2-year.",
-        "The high-yield spread is 3.85% (12/14), up 0.62 in a month.",
-        "Oil hit a four-month low; gold rose about 1%.",
-        "USD/TWD is 33.04 (12/14); the Taiwan dollar is still in its weakest 10-year zone."
+        "Taiwan's November CPI rose 2.53% year on year; inflation pressure is building.",
+        "Taiwan Cooperative puts a half-step (12.5 bp) hike at about 70%; First and Mega lean toward a hold.",
+        "US core PPI rose 0.4% month on month; Fed hike worries remain.",
+        "The US 10-year yield is 4.84% (12/15).",
+        "USD/TWD is 33.055 (12/15); the Taiwan dollar is near its weakest in ten years."
       ]
     },
     "sentiment": {
-      "lead": "US sentiment is at extreme fear but not panic: VIX is 25.4 and the term structure is not inverted.",
+      "lead": "Fear is still deepening, but Taiwan shows the flow conditions typical of oversold bounces: heavy margin deleveraging and short-term institutional buying.",
       "points": [
-        "Fear & Greed is 22.1, from about 29 a week ago.",
-        "VIX is at the 92nd percentile of the past year.",
-        "The VIX term ratio is 0.983, not yet inverted.",
-        "S&P 500 RSI is 31, near oversold but not there.",
-        "Only 2 of 11 sectors are above the 200-day line.",
-        "BofA fund manager survey: 56% expect a major AI spender to cut capex within six months."
+        "CNN Fear & Greed is 22.1, versus about 28 a week ago.",
+        "Margin debt fell 17.8% over 20 days (12/15); deleveraging is the clearest signal.",
+        "Only about one in ten stocks is above its 50-day line; the washout is near extreme.",
+        "7 new highs and 56 new lows; new lows did not expand.",
+        "Fubon Investment Consulting says shrinking margin debt has improved the market's positioning."
       ]
     },
     "sectors": {
-      "lead": "AI is splitting: Nvidia and memory kept falling, while Oracle's results and a big Cloudflare deal lifted software and cloud.",
+      "lead": "IC design, networking and cooling led today, the same AI supply chain that fell hardest in recent days. Financials and plastics still lag over a month.",
       "points": [
-        "Oracle (ORCL) rose 9.86% after beating on results and guidance.",
-        "Cloudflare (NET) rose 10.27% on a seven-year deal worth over $8.6B.",
-        "Software (IGV) rose 0.62%, the only sector gauge in the green.",
-        "SK hynix ADR fell 5.38%; SanDisk (SNDK) fell 4.58%.",
-        "Energy fell 2.26%; materials fell 2.24%.",
-        "AMD (AMD) rose 1.78%; Micron (MU) edged up 0.49%."
+        "Accton (2345) rose 7.26%; Asia Vital Components (3017) rose 7.03%.",
+        "Delta Electronics (2308) rose 5.66%; Fubon Financial (2881) rose 4.26%.",
+        "Communications and networking rose 8.21% over a month, the strongest group.",
+        "Financials fell 19.23% over a month; plastics fell 22.96%.",
+        "Capital Taiwan Select High Dividend (00919) fell 4.39%, mainly from today's NT$1.25 ex-dividend."
       ]
     },
     "taiwan": {
-      "lead": "Taiwan's open today faces less pressure than yesterday: chips fell only slightly, the TSMC ADR fell under 2%, and Taiwan already dropped 2.5% yesterday.",
+      "lead": "Institutions stopped selling for now, but the big picture of NT$400B of foreign selling in a month has not changed. Today's bounce came from local funds, dealers and large caps.",
       "points": [
-        "TSMC ADR fell 1.79%; its premium is about 4.9%.",
-        "ASE ADR fell 4.03%; UMC ADR fell 3.06%.",
-        "Foreign investors sold NT$9.0B on 12/15; NT$477.2B over a month.",
-        "Foreign net short in TAIEX futures is about 93,000 contracts; settlement is today.",
-        "Margin debt is down 17.8% in 20 days; deleveraging continues.",
-        "TWD at 33.04 (12/14), only about 0.1 weaker in a month."
+        "Foreigners bought only NT$0.056B on 12/16, ending the prior day's selling.",
+        "Foreign net selling over 20 days totals NT$400.6B.",
+        "Investment trusts bought NT$0.925B; dealers bought NT$3.375B.",
+        "Margin debt fell another NT$1.6B on 12/15; deleveraging continues.",
+        "Foreign TAIEX futures data for the 12/16 expiry is incomplete; the prior day's net short was about 93,000 contracts.",
+        "The TSMC ADR premium is about 4.9% (12/15)."
       ]
     },
     "regime": {
-      "lead": "By the rules the US is still a pullback with higher risk and Taiwan is still a bear market with higher risk; last night's drop turned on no new lights.",
+      "lead": "By the rules Taiwan is still a bear market with rising risk; today's surge did not change that. US stocks are still a pullback with rising risk.",
       "points": [
-        "Trend: the S&P 500 is 6.5% below its 200-day line, 8 days below it; the line is still rising.",
-        "Systemic lights: 2 on for the US — the index below its 200-day line and broad sector weakness.",
-        "Credit, the economy and financial conditions are fine; the high-yield spread is 3.85%, far from 5%.",
-        "Bottoming signals: the US has only extreme fear on (1); VIX and RSI are not there yet.",
-        "Taiwan has 3 on: margin deleveraging, a breadth washout and a surge in new lows.",
-        "History: since 1929, of 43 S&P 500 drops to this level, 19 went past −20%.",
-        "Of the 23 fast drops, 9 went past −20%; most stayed corrections.",
-        "Of 7 Taiwan drops to this level, 4 went past −30%.",
-        "Only 2 Taiwan drops were this fast; too few to rely on.",
-        "Flip: the S&P 500 below 6,255 is a bear market by definition.",
-        "5 closes below the 200-day line (7,375) with the line flattening → US turns weak.",
-        "3+ risk lights on → both the US and Taiwan may be turning bearish."
+        "Trend: the TAIEX is 12.5% below its 200-day line, below it for 9 days.",
+        "The 200-day line is still rising 1.56%; the long-term trend has not turned down.",
+        "Systemic lights: 2 on for Taiwan, the US below its 200-day line and collapsing breadth.",
+        "Credit, the economy and financial conditions show no stress yet; high-yield spreads are 3.85%, far from 5%.",
+        "Capitulation signals: 2 on for Taiwan, margin deleveraging and a breadth washout; the new-lows light went off.",
+        "History: since 2000 the TAIEX fell this far in 8 episodes, and all went past −20%.",
+        "Of those, 4 went past −30%; the median low was about −30%.",
+        "Only 2 were fast declines; the sample is too small, for reference only.",
+        "Flip: close back above 39,858, then 5 closes above the 200-day line, returns it to a pullback.",
+        "3 or more systemic lights would make it a bear driven by the economy or credit."
       ]
     },
     "watch": {
-      "lead": "The real tests are still ahead: retail sales tonight, the Commerce Secretary's testimony Thursday, and Micron's results Friday morning.",
+      "lead": "A dense test runs from tonight to Friday: US retail sales, Taiwan's central bank, Micron and the BOJ. Any miss could erase part of today's bounce.",
       "points": [
-        "TAIEX futures settle 12/16; watch whether foreign shorts keep shrinking.",
-        "US November retail sales at 21:30 Taipei on 12/16.",
-        "12/17: Taiwan central bank meeting; Commerce Secretary Lutnick testifies to Congress.",
-        "Micron (MU) results land early 12/18 Taipei time.",
-        "12/18: BOJ decision and US quadruple witching."
+        "US November retail sales come out at 21:30 Taipei on 12/16; the market expects flat.",
+        "12/17 Taiwan central bank meeting; the question is a half-step hike.",
+        "Micron (MU) reports early on 12/18 Taipei time.",
+        "12/18 BOJ decision; US quadruple witching the same day.",
+        "12/21 Anthropic joins the Nasdaq 100."
       ]
     }
   },
   "news": [
     {
-      "time": "2026-12-15",
-      "cat": "US stocks",
-      "impact": "bear",
+      "time": "2026-12-16",
+      "cat": "Taiwan",
+      "impact": "bull",
       "weight": 3,
-      "title": "Dow drops 786 points and erases its 2026 gain; S&P 500 falls 1.30%",
-      "source": "Anue, 2026-12-15",
-      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%BE%8C-%E9%81%93%E7%93%8A%E9%87%8D%E6%8C%AB%E8%B6%85780%E9%BB%9E-%E9%82%A3%E6%8C%87%E9%9B%99%E9%9B%99%E5%90%90%E5%85%89%E4%BB%8A%E5%B9%B4%E6%BC%B2%E5%B9%85-%E8%BC%9D%E9%81%94%E8%B7%8C%E7%A0%B4120%E7%BE%8E%E5%85%83-%E5%89%B5%E9%80%BE-220011477.html",
-      "read": "Selling spread from AI to the broad market and energy; SPY tier 3 is now 3.8% away.",
+      "title": "TAIEX breaks below 35,000 intraday, then rallies nearly 2,100 points to close up 764 at 36,867",
+      "source": "Economic Daily News (CNA), 2026-12-16",
+      "url": "https://money.udn.com/money/story/5612/9943656",
+      "read": "An expiry-day V-turn with all three institutional groups buying, but foreign buying was tiny: an oversold bounce in a bear market. 0050 is now 5.7% from tier 5.",
       "module": "overview"
     },
     {
-      "time": "2026-12-15",
-      "cat": "Macro",
-      "impact": "bear",
-      "weight": 3,
-      "title": "US November core PPI rises 0.4% m/m, above forecasts",
-      "source": "Yahoo Finance, 2026-12-15",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html",
-      "read": "Sticky inflation raises the odds of more Fed hikes next year; richly valued tech feels it most.",
-      "module": "macro"
-    },
-    {
-      "time": "2026-12-15",
+      "time": "2026-12-16",
       "cat": "Semis",
-      "impact": "bear",
-      "weight": 2,
-      "title": "Nvidia falls 3.56% to $119.22, a low of more than a year and a half",
-      "source": "Anue, 2026-12-15",
-      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%BE%8C-%E9%81%93%E7%93%8A%E9%87%8D%E6%8C%AB%E8%B6%85780%E9%BB%9E-%E9%82%A3%E6%8C%87%E9%9B%99%E9%9B%99%E5%90%90%E5%85%89%E4%BB%8A%E5%B9%B4%E6%BC%B2%E5%B9%85-%E8%BC%9D%E9%81%94%E8%B7%8C%E7%A0%B4120%E7%BE%8E%E5%85%83-%E5%89%B5%E9%80%BE-220011477.html",
-      "read": "Nvidia is a key weight in QQQ and both AB funds, and it drives sentiment in Taiwan's AI supply chain.",
-      "module": "sectors"
+      "impact": "bull",
+      "weight": 3,
+      "title": "TSMC confirms a US$22.6B Texas fab, the first planned for 2nm",
+      "source": "CNA, 2026-12-16",
+      "url": "https://www.cna.com.tw/news/afe/202612160031.aspx",
+      "read": "C.C. Wei stressed huge demand for advanced chips, easing fears of AI capex cuts; it was the catalyst for TSMC turning positive today.",
+      "module": "taiwan"
     },
     {
-      "time": "2026-12-15",
-      "cat": "Earnings",
+      "time": "2026-12-16",
+      "cat": "Taiwan",
       "impact": "bull",
       "weight": 2,
-      "title": "Oracle beats on results; shares jump 9.86%",
-      "source": "Anue, 2026-12-15",
-      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%BE%8C-%E9%81%93%E7%93%8A%E9%87%8D%E6%8C%AB%E8%B6%85780%E9%BB%9E-%E9%82%A3%E6%8C%87%E9%9B%99%E9%9B%99%E5%90%90%E5%85%89%E4%BB%8A%E5%B9%B4%E6%BC%B2%E5%B9%85-%E8%BC%9D%E9%81%94%E8%B7%8C%E7%A0%B4120%E7%BE%8E%E5%85%83-%E5%89%B5%E9%80%BE-220011477.html",
-      "read": "AI cloud demand is still strong; the worry is funding and capex, not vanishing demand.",
+      "title": "Global Unichip goes from limit-down to limit-up, MediaTek up over 4%, institutions net buyers for 3 days",
+      "source": "China Times, 2026-12-16",
+      "url": "https://www.chinatimes.com/realtimenews/20261216003286-260410",
+      "read": "IC design led the bounce, and Global Unichip is Allianz Taiwan Tech's top holding. Foreign buying is still too small to call a return.",
       "module": "sectors"
     },
     {
-      "time": "2026-12-15",
-      "cat": "Macro",
+      "time": "2026-12-16",
+      "cat": "Taiwan",
       "impact": "neutral",
       "weight": 2,
-      "title": "S&P 500 and Dow post lowest closes since April; oil at a four-month low",
-      "source": "Reuters, 2026-12-15",
-      "url": "https://investing.com/news/economy-news/trading-day-sp-500-posts-lowest-close-since-april-5088485",
-      "read": "Cheaper oil hurts energy stocks now, but if it cools inflation it eases pressure on the Fed to hike.",
-      "module": "macro"
-    },
-    {
-      "time": "2026-12-15",
-      "cat": "Tech",
-      "impact": "bull",
-      "weight": 1,
-      "title": "Cloudflare signs a seven-year AI compute deal worth over $8.6B; shares up 10.27%",
-      "source": "Anue, 2026-12-15",
-      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%BE%8C-%E9%81%93%E7%93%8A%E9%87%8D%E6%8C%AB%E8%B6%85780%E9%BB%9E-%E9%82%A3%E6%8C%87%E9%9B%99%E9%9B%99%E5%90%90%E5%85%89%E4%BB%8A%E5%B9%B4%E6%BC%B2%E5%B9%85-%E8%BC%9D%E9%81%94%E8%B7%8C%E7%A0%B4120%E7%BE%8E%E5%85%83-%E5%89%B5%E9%80%BE-220011477.html",
-      "read": "AI infrastructure orders keep growing, in contrast to falling chip stocks.",
-      "module": "sectors"
-    },
-    {
-      "time": "2026-12-15",
-      "cat": "Tech",
-      "impact": "bear",
-      "weight": 1,
-      "title": "BofA survey: 56% of fund managers expect a major AI spender to cut capex within six months",
-      "source": "Yahoo Finance, 2026-12-15",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html",
-      "read": "This is the core doubt behind lower valuations for chips and Taiwan's AI supply chain.",
+      "title": "TAIEX swings 2,099 points, the 7th largest range ever, on NT$864.6B turnover",
+      "source": "ETtoday, 2026-12-16",
+      "url": "https://finance.ettoday.net/news/3289717",
+      "read": "Huge swings show bulls and bears still fighting. Big up days are common in bear markets; one day does not mark a bottom.",
       "module": "sentiment"
     },
     {
+      "time": "2026-12-13",
+      "cat": "Policy",
+      "impact": "bear",
+      "weight": 2,
+      "title": "Taiwan central bank meets 12/17; November CPI 2.53%, some banks expect a half-step hike",
+      "source": "Liberty Times, 2026-12-13",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5671197",
+      "read": "A hike would help bank margins but weigh on richly valued tech and property; it affects both Cathay Taiwan High Dividend and 0050.",
+      "module": "macro"
+    },
+    {
       "time": "2026-12-15",
       "cat": "Macro",
       "impact": "bear",
-      "weight": 1,
-      "title": "Goldman raises 12-month US recession odds to 20% from 15%",
+      "weight": 2,
+      "title": "US November core PPI rises 0.4% month on month, above forecasts",
       "source": "Yahoo Finance, 2026-12-15",
       "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html",
-      "read": "Growth worries are rising, but this site's recession and credit lights are still off.",
-      "module": "regime"
+      "read": "Covered in the morning edition. A strong retail sales print tonight could revive hike fears and weigh on US and Taiwan tech.",
+      "module": "macro"
+    },
+    {
+      "time": "2026-12-14",
+      "cat": "Earnings",
+      "impact": "neutral",
+      "weight": 1,
+      "title": "Micron reports Thursday after the close; retail sales due Wednesday",
+      "source": "Yahoo Finance, 2026-12-14",
+      "url": "https://finance.yahoo.com/news/expect-markets-week-jobs-report-100000936.html",
+      "read": "Micron is a bellwether for memory and AI demand; results will move QQQ, AB International Technology and Taiwan memory stocks.",
+      "module": "watch"
     }
   ],
   "events": [
     {
       "date": "2026-12-16",
-      "label": "TAIEX December futures settle; US November retail sales (21:30 Taipei)"
+      "label": "US November retail sales and industrial production (from 21:30 Taipei)"
     },
     {
       "date": "2026-12-17",
-      "label": "Taiwan central bank meeting; ECB and BoE rate decisions; US Commerce Secretary testifies (chip exports)"
+      "label": "Taiwan central bank meeting; ECB and BOE rate decisions; US Commerce Secretary testifies to Congress (chip exports)"
     },
     {
       "date": "2026-12-18",
-      "label": "Micron (MU) results (12/17 after the US close, early 12/18 Taipei); BOJ decision; US quadruple witching"
+      "label": "Micron (MU) earnings (12/17 after the US close, early 12/18 Taipei); BOJ rate decision; US quadruple witching"
     },
     {
       "date": "2026-12-21",
-      "label": "Anthropic joins the Nasdaq-100"
+      "label": "Anthropic joins the Nasdaq 100"
     }
   ],
   "actions": [
     {
       "kind": "do",
-      "head": "Keep regular investing on plan.",
-      "text": "No new trigger today; QQQ tier 4 is about 3.0% away and SPY tier 3 about 3.8%."
+      "head": "Keep regular DCA on plan.",
+      "text": "No new trigger under the framework today; 0050 is 5.7% from tier 5 and QQQ 3.0% from tier 4."
     },
     {
       "kind": "dont",
-      "head": "Don't read the small chip-index dip as chips bottoming.",
-      "text": "Nvidia broke below $120 and memory stocks kept falling; direction is unclear until Micron reports."
+      "head": "Don't take one big up day as the end of the bear market.",
+      "text": "Foreigners bought only NT$0.056B, and the TAIEX is still 12.5% below its 200-day line."
     },
     {
       "kind": "watch",
-      "head": "Watch today's futures settlement and foreign shorts.",
-      "text": "Shrinking shorts plus net cash buying would be the sign that selling is easing."
+      "head": "Watch the central bank tomorrow and Micron early Friday.",
+      "text": "Only if both go well does the bounce have room to last; a miss on either could give back today's gains."
     },
     {
       "kind": "flip",
-      "head": "S&P 500 below 6,255 means a US bear market by definition.",
-      "text": "Another condition: 3+ risk lights on means it may be turning bearish."
+      "head": "TAIEX back above 39,858, then 5 closes above 42,121, returns it to a pullback.",
+      "text": "The other condition: 3 or more systemic lights would mark a bear driven by the economy or credit."
     }
   ],
   "changes": [
     {
-      "dir": "down",
-      "title": "S&P 500",
-      "fig": "−1.30%",
-      "say": "Lowest close since April."
-    },
-    {
-      "dir": "down",
-      "title": "Nvidia",
-      "fig": "−3.56%",
-      "say": "Below $120, about half its peak."
+      "dir": "up",
+      "title": "TAIEX",
+      "fig": "+2.12%",
+      "say": "A V-turn after an intraday plunge, closing at 36,867."
     },
     {
       "dir": "up",
-      "title": "Oracle",
-      "fig": "+9.86%",
-      "say": "Results beat forecasts."
+      "title": "MediaTek",
+      "fig": "+4.62%",
+      "say": "IC design led gains."
     },
     {
       "dir": "up",
-      "title": "Core PPI m/m",
-      "fig": "+0.4%",
-      "say": "Twice the forecast; hike worries return."
+      "title": "Foreign cash buying",
+      "fig": "+NT$0.056B",
+      "say": "Selling stopped, but the amount is small."
+    },
+    {
+      "dir": "up",
+      "title": "0050 distance to tier 5",
+      "fig": "5.7%",
+      "say": "Widened from 4.1%."
     },
     {
       "dir": "down",
-      "title": "QQQ tier 4 distance",
-      "fig": "3.0%",
-      "say": "Down from 3.8%."
+      "title": "Margin debt, 20 days",
+      "fig": "−17.8%",
+      "say": "Deleveraging continues; positioning is cleaner."
     },
     {
-      "dir": "down",
-      "title": "Fear & Greed",
-      "fig": "22.1",
-      "say": "Extreme fear, from about 29 a week ago."
+      "dir": "flat",
+      "title": "Taiwan risk lights",
+      "fig": "2 on",
+      "say": "Still a bear market with rising risk."
     }
   ],
   "focus_items": {
     "SPY": {
-      "tag": "Deeper pullback · tier 3 3.8% away",
+      "tag": "Pullback deepens · tier 3 is 3.8% away",
       "tone": "warn",
-      "view": "By the rules SPY is still in a pullback, but hotter core inflation may stretch it out; tier 3 is now 3.8% away.",
+      "view": "SPY is unchanged from the morning edition; by the rules still a pullback with rising risk. Tonight's retail sales is the next test after core inflation.",
       "points": [
         "Closed 688.57 on 12/15, down 1.27%.",
-        "11.6% below the high, 6.4% below the 200-day line.",
+        "Down 11.6% from the high, 6.4% below the 200-day line.",
         "Tier 3 is 662.23, 3.8% away."
       ],
       "news": [
@@ -327,49 +311,49 @@
     "QQQ": {
       "tag": "Tier 4 is 3.0% away",
       "tone": "warn",
-      "view": "QQQ is still the nearest of the nine to its next tier; Nvidia fell again while Oracle surged, and Micron's results Friday morning are the key.",
+      "view": "QQQ is still the closest of the nine to its next tier. Micron's results early Friday will decide whether chip stocks can stop falling.",
       "points": [
         "Closed 626.53 on 12/15, down 0.83%.",
-        "17.5% below the high, 8.7% below the 200-day line.",
+        "Down 17.5% from the high, 8.7% below the 200-day line.",
         "Tier 4 is 607.73, 3.0% away."
       ],
       "news": [
         {
-          "date": "2026-12-15",
-          "title": "Oracle beats on results; shares jump 9.86%",
-          "source": "Anue, 2026-12-15",
-          "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%BE%8C-%E9%81%93%E7%93%8A%E9%87%8D%E6%8C%AB%E8%B6%85780%E9%BB%9E-%E9%82%A3%E6%8C%87%E9%9B%99%E9%9B%99%E5%90%90%E5%85%89%E4%BB%8A%E5%B9%B4%E6%BC%B2%E5%B9%85-%E8%BC%9D%E9%81%94%E8%B7%8C%E7%A0%B4120%E7%BE%8E%E5%85%83-%E5%89%B5%E9%80%BE-220011477.html",
-          "read": "Software and cloud held up the Nasdaq, so QQQ fell less than the broad market."
+          "date": "2026-12-14",
+          "title": "Micron reports Thursday after the close",
+          "source": "Yahoo Finance, 2026-12-14",
+          "url": "https://finance.yahoo.com/news/expect-markets-week-jobs-report-100000936.html",
+          "read": "A bellwether for memory and AI demand; results will move QQQ's semiconductor weight directly."
         }
       ]
     },
     "TW_0050": {
-      "tag": "Bear · tier 5 4.1% away",
+      "tag": "Bear bounce · tier 5 is 5.7% away",
       "tone": "neg",
-      "view": "0050's numbers are the same as the afternoon edition and it is still a bear market by the rules; watch how the TSMC ADR drop carries into today's open.",
+      "view": "0050 bounced with TSMC today, but by the rules it is still a bear market. The bounce pushed tier 5 out to 5.7%; until it regains the 200-day line it is only a bounce.",
       "points": [
-        "Closed 85.00 on 12/15, down 2.35%.",
-        "27.0% below the high, 13.0% below the 200-day line.",
-        "Tier 5 is 81.55, 4.1% away."
+        "Closed 86.50 on 12/16, up 1.76%.",
+        "Down 25.8% from the high, 11.5% below the 200-day line.",
+        "Tier 5 is 81.55, 5.7% away."
       ],
       "news": [
         {
-          "date": "2026-12-15",
-          "title": "TSMC ADR falls 1.79%; ASE ADR falls 4.03%",
-          "source": "Anue, 2026-12-15",
-          "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%BE%8C-%E9%81%93%E7%93%8A%E9%87%8D%E6%8C%AB%E8%B6%85780%E9%BB%9E-%E9%82%A3%E6%8C%87%E9%9B%99%E9%9B%99%E5%90%90%E5%85%89%E4%BB%8A%E5%B9%B4%E6%BC%B2%E5%B9%85-%E8%BC%9D%E9%81%94%E8%B7%8C%E7%A0%B4120%E7%BE%8E%E5%85%83-%E5%89%B5%E9%80%BE-220011477.html",
-          "read": "TSMC is 0050's top weight; with the ADR down under 2%, today's open faces less pressure than yesterday."
+          "date": "2026-12-16",
+          "title": "TSMC confirms a US$22.6B Texas fab, the first planned for 2nm",
+          "source": "CNA, 2026-12-16",
+          "url": "https://www.cna.com.tw/news/afe/202612160031.aspx",
+          "read": "TSMC is 0050's largest weight; the demand signal helped it turn positive and close at NT$2,020."
         }
       ]
     },
     "FUND_FJV": {
-      "tag": "Tier 4 · the buffer",
+      "tag": "Tier 4 · the nine's buffer",
       "tone": "warn",
-      "view": "Fidelity Japan Value (LU0997587083) is still the steadiest non-US name; Friday's BOJ decision is the main swing factor this week.",
+      "view": "Fidelity Japan Value (LU0997587083) fell with global stocks on its 12/15 NAV but remains the steadiest non-US name. Friday's BOJ decision is the week's main variable.",
       "points": [
-        "NAV 47.57 on 12/14, down 0.34%.",
-        "20.2% below the high.",
-        "Tier 5 is 41.75, 12.2% away."
+        "12/15 NAV 46.99, down 1.22%.",
+        "Down 21.2% from the high.",
+        "Tier 5 is 41.75, 11.2% away."
       ],
       "news": [
         {
@@ -382,31 +366,31 @@
       ]
     },
     "FUND_NBTJ": {
-      "tag": "NAV yet to show slump",
+      "tag": "NAV pending update",
       "tone": "warn",
-      "view": "NB Taiwan-Japan's 12/14 NAV rose slightly and does not yet show Taiwan's 12/15 slump; the next NAV will likely fall.",
+      "view": "Neuberger Berman Taiwan-Japan (TW000T5011A9) NAV runs only to 12/14, missing both the 12/15 plunge and today's bounce, which roughly offset. Its top holding Jentech is in the cooling group that led today.",
       "points": [
-        "NAV 16.42 on 12/14, up 0.61%.",
-        "18.8% below the high.",
+        "12/14 NAV 16.42, up 0.61%.",
+        "Down 18.8% from the high.",
         "Tier 5 is 14.16, 13.8% away."
       ],
       "news": [
         {
-          "date": "2026-12-15",
-          "title": "Taiwan drops 926 points; ASE (3711) falls 4.27% as selling spreads beyond tech",
-          "source": "Focus Taiwan (CNA), 2026-12-15",
-          "url": "https://focustaiwan.tw/business/202612150013",
-          "read": "Top holding Jentech is in the AI cooling chain; peer AVC fell 5.57%, a near-term drag on the NAV."
+          "date": "2026-12-16",
+          "title": "TAIEX rallies nearly 2,100 points; cooling, networking and IC design lead",
+          "source": "Economic Daily News (CNA), 2026-12-16",
+          "url": "https://money.udn.com/money/story/5612/9943656",
+          "read": "Asia Vital Components rose 7.03%; Jentech, in the same cooling group, is the fund's top holding, so its Taiwan part may recover."
         }
       ]
     },
     "FUND_ABIT": {
-      "tag": "Tiers used · awaits Micron",
+      "tag": "All tiers used · awaiting Micron",
       "tone": "neg",
-      "view": "AB International Technology's NAV runs only through 12/14 and does not yet show Nvidia breaking $120; Oracle's jump offsets part of it, and Micron's results Friday are the most direct factor.",
+      "view": "AB International Technology's 12/15 NAV was nearly flat as Oracle's jump offset Nvidia's drop. Micron's results early Friday are the most direct variable.",
       "points": [
-        "NAV 1,253.26 on 12/14, down 1.49%.",
-        "28.0% below the high, 14.0% below the 200-day line.",
+        "12/15 NAV 1,252.19, down 0.09%.",
+        "Down 28.1% from the high, 14.1% below the 200-day line.",
         "Shares 7 names with AB American Growth, about 23.5% combined."
       ],
       "news": [
@@ -420,13 +404,13 @@
       ]
     },
     "FUND_ABUS": {
-      "tag": "Most resilient · tier 3 5.0% away",
+      "tag": "Most resilient · tier 3 is 3.7% away",
       "tone": "warn",
-      "view": "AB American Growth still has the shallowest drawdown of the nine, but top holding Nvidia fell another 3.56% on 12/15, so the next NAV should move closer to tier 3.",
+      "view": "AB American Growth still has the shallowest drawdown of the nine, but its 12/15 NAV now reflects Nvidia's drop, bringing tier 3 to 3.7% away.",
       "points": [
-        "NAV 84.60 on 12/14, down 1.09%.",
-        "10.5% below the high, 5.4% below the 200-day line.",
-        "Tier 3 is 80.35, 5.0% away."
+        "12/15 NAV 83.41, down 1.41%.",
+        "Down 11.8% from the high, 6.7% below the 200-day line.",
+        "Tier 3 is 80.35, 3.7% away."
       ],
       "news": [
         {
@@ -439,40 +423,40 @@
       ]
     },
     "FUND_AZTT": {
-      "tag": "Tiers used · deepest",
+      "tag": "All tiers used · deepest of the nine",
       "tone": "neg",
-      "view": "Allianz Taiwan Technology's 12/15 NAV already shows Taiwan's slump and it remains the deepest of the nine; US chips fell less last night, so today's pressure is lighter.",
+      "view": "Allianz Taiwan Tech's NAV runs only to 12/15 and misses today's bounce, including Global Unichip's limit-up. It is still the deepest of the nine, with the highest one-year volatility.",
       "points": [
-        "NAV 494.13 on 12/15, down 3.27%.",
-        "43.9% below the high, 28.8% below the 200-day line.",
-        "One-year volatility 52.3%, the highest of the nine."
+        "12/15 NAV 494.13, down 3.27%.",
+        "Down 43.9% from the high, 28.8% below the 200-day line.",
+        "One-year volatility 52.3%, highest of the nine."
       ],
       "news": [
         {
-          "date": "2026-12-15",
-          "title": "Auras: cooling to exceed 60% of revenue next year, orders out to 2028",
-          "source": "Anue, 2026-12-15",
-          "url": "https://news.cnyes.com/news/id/6694213",
-          "read": "The fund leans on AI cooling and substrates; orders stay strong, and what fell is valuation and mood."
+          "date": "2026-12-16",
+          "title": "Global Unichip goes from limit-down to limit-up as IC design leads the bounce",
+          "source": "China Times, 2026-12-16",
+          "url": "https://www.chinatimes.com/realtimenews/20261216003286-260410",
+          "read": "Global Unichip is the fund's top holding at about 7.65%; the next NAV will reflect today's bounce."
         }
       ]
     },
     "FUND_CTHD": {
-      "tag": "Tiers used · bear",
+      "tag": "All tiers used · bear market",
       "tone": "neg",
-      "view": "Cathay Taiwan High Dividend's 12/15 NAV gave back the prior day's bounce and it is still a bear market by the rules; for top holdings TSMC and MediaTek, watch the ADR and chip index today.",
+      "view": "Cathay Taiwan High Dividend's NAV runs only to 12/15; today its top two holdings, TSMC and MediaTek, both closed higher. By the rules it is still a bear market; a bounce counts only after it regains its averages.",
       "points": [
-        "NAV 59.37 on 12/15, down 3.13%.",
-        "36.9% below the high, 20.4% below the 200-day line.",
-        "Shares 6 names with Allianz Taiwan Technology, about 26.8% combined."
+        "12/15 NAV 59.37, down 3.13%.",
+        "Down 36.9% from the high, 20.4% below the 200-day line.",
+        "Shares 6 names with Allianz Taiwan Tech, about 26.8% combined."
       ],
       "news": [
         {
-          "date": "2026-12-15",
-          "title": "TSMC falls NT$50 to NT$2,000; MediaTek falls 2.75%",
-          "source": "Anue, 2026-12-15",
-          "url": "https://news.cnyes.com/news/id/6694216",
-          "read": "Both top holdings fell, already reflected in the 12/15 NAV."
+          "date": "2026-12-16",
+          "title": "TSMC closes at NT$2,020, up 1%; MediaTek up NT$155 to NT$3,510",
+          "source": "ETtoday, 2026-12-16",
+          "url": "https://finance.ettoday.net/news/3289717",
+          "read": "Both top holdings bounced; the next NAV may recover part of the loss."
         }
       ]
     }
